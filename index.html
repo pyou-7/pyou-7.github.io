@@ -4,426 +4,621 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jialin You | Data Engineer</title>
+    <meta name="color-scheme" content="light dark">
+    <title>Jialin (Patrick) You | AI &amp; BI Engineering</title>
     <meta name="description"
-        content="Portfolio of Jialin You, a Data Engineer and Analytics Engineer specializing in Python, SQL, and Cloud Technologies.">
+        content="Patrick You builds AI assistants, self-service dashboards and automated data pipelines so teams can answer business questions on their own.">
+    <meta name="author" content="Jialin You">
+    <meta name="theme-color" content="#1f201d" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#f8f6ef" media="(prefers-color-scheme: light)">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap"
-        rel="stylesheet">
+    <link rel="canonical" href="https://pyou-7.github.io/">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://pyou-7.github.io/",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Jialin You",
+            "alternateName": "Patrick You",
+            "url": "https://pyou-7.github.io/",
+            "image": "https://pyou-7.github.io/images/portrait-480.webp",
+            "knowsAbout": ["AI engineering", "Business intelligence", "Data engineering", "Full-stack development"],
+            "sameAs": ["https://github.com/pyou-7", "https://www.linkedin.com/in/jialin-you/"]
+        }
+    }
+    </script>
 
-    <!-- Styles -->
+    <!-- Open Graph / Social -->
+    <meta property="og:url" content="https://pyou-7.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jialin (Patrick) You | AI &amp; BI Engineering">
+    <meta property="og:description"
+        content="Patrick You builds AI assistants, self-service dashboards and automated data pipelines so teams can answer business questions on their own.">
+    <meta property="og:image" content="https://pyou-7.github.io/images/portfolio-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Patrick You, AI &amp; BI Engineer">
+    <meta name="twitter:image" content="https://pyou-7.github.io/images/portfolio-preview.png">
+    <meta name="twitter:image:alt" content="Patrick You, AI &amp; BI Engineer">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jialin (Patrick) You | AI &amp; BI Engineering">
+    <meta name="twitter:description"
+        content="Patrick You builds AI assistants, self-service dashboards and automated data pipelines so teams can answer business questions on their own.">
+
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23242420'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23da7957' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='ui-monospace,monospace' font-size='26' font-weight='700'%3EJY%3C/text%3E%3C/svg%3E">
+
+    <!-- Prevent theme flash before stylesheet paints -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    <!-- Main Styles -->
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <!-- Deferred Script -->
+    <link rel="stylesheet" media="print" href="css/print.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/showcase.js" defer></script>
 </head>
 
 <body>
+    <!-- Font Awesome Free 5.15.4 by @fontawesome https://fontawesome.com
+         CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · converted from local glyphs -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+        <symbol id="icon-github" viewBox="0 0 496 512"><path transform="translate(0 448) scale(1 -1)" d="M166 51Q166 47 161 47Q155 46 155 51Q155 54 160 54Q166 55 166 51ZM141 57Q146 56 145 52Q144 48 139 50Q133 51 134.5 55.0Q136 59 141 57ZM179 57Q184 57 184.5 54.0Q185 51 180 49Q175 48 174.5 52.0Q174 56 179 57ZM245 440Q350 440 423.0 369.5Q496 299 496 196Q496 113 449.5 47.5Q403 -18 328 -43Q320 -45 315.5 -41.0Q311 -37 311 -31Q311 -30 311.0 1.5Q311 33 311 53Q311 85 294 99Q316 102 328.0 104.0Q340 106 358.0 113.0Q376 120 385.5 131.0Q395 142 402.0 162.0Q409 182 409 210Q409 229 403.0 241.0Q397 253 383 268Q395 299 381 336Q371 339 354.0 332.5Q337 326 324 318L312 309Q281 318 248.5 318.0Q216 318 186 309Q181 313 172.0 318.5Q163 324 144.5 331.5Q126 339 117 336Q102 299 114 268Q91 243 91 210Q91 182 98.0 162.0Q105 142 114.0 131.0Q123 120 140.0 113.0Q157 106 169.5 103.5Q182 101 203 99Q190 87 187 65Q177 61 166.5 59.0Q156 57 140.0 63.0Q124 69 114 86Q108 97 98.5 103.5Q89 110 82 111L76 112Q54 112 74 97Q81 93 88.0 84.0Q95 75 98 68L102 60Q108 40 129.5 32.5Q151 25 169 28L186 30Q186 18 186.5 -6.0Q187 -30 187 -31Q187 -37 182.5 -41.0Q178 -45 170 -43Q94 -18 47.0 47.5Q0 113 0 196Q0 300 70.5 370.0Q141 440 245 440ZM97 95Q99 97 102 94Q105 91 103 89Q101 87 98 90Q95 93 97 95ZM86 103Q88 105 91 104Q94 102 93 100Q92 97 89 99Q85 101 86 103ZM119 68Q121 71 125 67Q129 63 127 60Q124 57 120 61Q116 65 119 68ZM107 82Q110 85 113 80Q116 76 113 74Q110 72 107.5 76.5Q105 81 107 82Z"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 448 512"><path transform="translate(0 448) scale(1 -1)" d="M416 416Q429 416 438.5 406.5Q448 397 448 384V0Q448 -13 438.5 -22.5Q429 -32 416 -32H32Q19 -32 9.5 -22.5Q0 -13 0 0V384Q0 397 9.5 406.5Q19 416 32 416ZM135 32H136V246H69V32ZM75.0 286.5Q86 275 102.0 275.0Q118 275 129.5 286.5Q141 298 141.0 313.5Q141 329 129.5 340.5Q118 352 102.0 352.0Q86 352 75.0 340.5Q64 329 64.0 313.5Q64 298 75.0 286.5ZM384 32V149Q384 199 367.5 225.0Q351 251 305 251Q282 251 265.5 241.0Q249 231 242 217H241V246H177V32H244V138Q244 163 252.0 178.0Q260 193 283 193Q295 193 303.0 188.0Q311 183 313.5 173.0Q316 163 317.0 155.5Q318 148 318 136V32Z"/></symbol>
+        <symbol id="icon-envelope" viewBox="0 0 512 512"><path transform="translate(0 448) scale(1 -1)" d="M502 257Q505 260 508.5 258.0Q512 256 512 252V48Q512 28 498.0 14.0Q484 0 464 0H48Q28 0 14.0 14.0Q0 28 0 48V252Q0 256 3.5 257.5Q7 259 10 257Q43 232 164 144Q166 142 177.5 133.0Q189 124 196.0 119.5Q203 115 214.0 108.5Q225 102 235.5 99.0Q246 96 256.0 96.0Q266 96 276.5 99.0Q287 102 298.5 108.5Q310 115 317.0 120.0Q324 125 335.0 133.5Q346 142 348 144Q466 229 502 257ZM256 128Q248 128 236.5 133.5Q225 139 218.0 143.5Q211 148 197.5 158.5Q184 169 183 169Q61 258 9 298Q0 305 0 317V336Q0 356 14.0 370.0Q28 384 48 384H464Q484 384 498.0 370.0Q512 356 512 336V317Q512 305 503 298Q454 260 329 169Q328 169 314.5 158.5Q301 148 294.0 143.5Q287 139 275.5 133.5Q264 128 256 128Z"/></symbol>
+    </svg>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">Jialin You</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact" class="nav-cta">Contact Me</a></li>
-        </ul>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="hero-badge">Data Engineer & Analytics Specialist</div>
-        <h1 class="hero-title">Turning Complex Data Into <br><span>Business Insights</span></h1>
-        <p class="hero-subtitle">
-            I build scalable data pipelines, optimize storage architectures, and design interactive dashboards that
-            transform complex data into actionable strategic insights.
-        </p>
-        <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-        </div>
-    </section>
+    <!-- Header / Floating Navbar -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <a href="#hero" class="logo" aria-label="Jialin (Patrick) You — Home">
+                <img class="avatar" src="images/portrait-480.webp" width="40" height="40" alt="">
+                <span class="logo-text">Jialin (Patrick) You</span>
+            </a>
 
-    <!-- Trust Signals -->
-    <div class="trust-section">
-        <p class="trust-text">Delivering impact across industries</p>
-        <div class="trust-logos">
-            <span>Education</span>
-            <span>Consulting</span>
-            <span>Entertainment</span>
-            <span>Retail</span>
-            <span>Technology</span>
-        </div>
-    </div>
+            <div class="header-actions">
+                <nav class="site-nav" aria-label="Primary">
+                    <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle"
+                        aria-controls="site-menu" aria-expanded="false">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                            <line x1="4" y1="7" x2="20" y2="7" />
+                            <line x1="4" y1="12" x2="20" y2="12" />
+                            <line x1="4" y1="17" x2="20" y2="17" />
+                        </svg>
+                        <span>Menu</span>
+                    </button>
 
-    <!-- About Section -->
-    <section id="about">
-        <div class="about-grid">
-            <div class="about-image-wrapper">
-                <img src="images/You_Patrick-006.jpg" alt="Jialin You" class="about-image">
-            </div>
-            <div class="about-content">
-                <span class="section-tag">About Me</span>
-                <h2 class="section-title">Analytics Engineer</h2>
-                <p class="section-desc" style="margin: 0 0 2rem 0; text-align: left;">
-                    I am an Analytics Engineer with 2 years of experience spanning the full data lifecycle, including
-                    roles in Data Engineering, Analytics Engineering, and Business Intelligence. I specialize in
-                    building scalable infrastructure and transforming complex datasets into actionable business
-                    insights. With an M.S. in Business Analytics from UCLA Anderson, I bring a comprehensive technical
-                    skillset to drive data-driven decision making.
-                </p>
-            </div>
-        </div>
+                    <ul id="site-menu" class="site-menu" popover="auto">
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#certifications">Certifications</a></li>
+                        <li><a href="#contact" class="nav-cta">Contact</a></li>
+                    </ul>
+                </nav>
 
-        <!-- Experience Section -->
-        <div style="max-width: 800px; margin: 4rem auto 0;">
-            <h2 class="section-title" style="text-align: center;">Professional Experiences</h2>
-            <div class="experience-list">
-                <!-- Role 1 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">Business Intelligence Analyst</span>
-                        <span class="exp-date">Jan 2025 - Apr 2025</span>
-                    </div>
-                    <div class="exp-company">Groundworks</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Analyzed business performance metrics and generated actionable data insights.
-                    </p>
-                </div>
-
-                <!-- Role 2 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">Data Engineer</span>
-                        <span class="exp-date">Jun 2024 - Dec 2024</span>
-                    </div>
-                    <div class="exp-company">Data-Sleek</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Building scalable data infrastructure and optimizing ETL pipelines.
-                    </p>
-                </div>
-
-                <!-- Role 3 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">Business Intelligence Engineer</span>
-                        <span class="exp-date">May 2024 - Aug 2024</span>
-                    </div>
-                    <div class="exp-company">Global Music Rights</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Developed BI solutions and interactive dashboards for music rights management.
-                    </p>
-                </div>
-
-                <!-- Role 4 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">Data Analyst</span>
-                        <span class="exp-date">Jun 2022 - Sep 2022</span>
-                    </div>
-                    <div class="exp-company">Monster Energy</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Supported sales operations with data analysis and reporting automation.
-                    </p>
-                </div>
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"
+                    aria-pressed="false" title="Toggle light/dark theme">
+                    <svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <circle cx="12" cy="12" r="4" />
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                    </svg>
+                    <svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true" focusable="false">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                    </svg>
+                </button>
             </div>
         </div>
+    </header>
 
-        <!-- Education Section -->
-        <div style="max-width: 800px; margin: 4rem auto 0;">
-            <h2 class="section-title" style="text-align: center;">Education</h2>
-            <div class="experience-list">
-                <!-- Education 1 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">Data Engineering Bootcamp</span>
-                        <span class="exp-date">Nov 2024 - Feb 2025</span>
+    <main id="main-content" tabindex="-1">
+        <!-- Hero Section: Introduction -->
+        <section id="hero" class="hero-section" tabindex="-1">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <h1 class="hero-title"><span class="screen-copy">Patrick <em>You</em><span>.</span></span><a class="print-copy" href="https://pyou-7.github.io/">Jialin (Patrick) You</a></h1>
+                    <p class="role-line">AI &amp; BI Engineer</p>
+                    <p class="hero-subtitle">I build the <strong>next generation of business intelligence</strong> by combining data engineering,
+                        interactive dashboards, and AI applications that let anyone ask questions and get answers from their business data.</p>
+                    <p class="degree">M.S. in Business Analytics · UCLA Anderson</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore projects</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                                <polyline points="12 5 19 12 12 19" />
+                            </svg>
+                        </a>
+
+                        <a href="Patrick-You-Resume.pdf" class="btn btn-secondary resume" target="_blank" rel="noopener">
+                            Résumé <span aria-hidden="true">↗</span><span class="visually-hidden"> (PDF)</span>
+                        </a>
+                        <div class="hero-socials">
+                            <a href="https://github.com/pyou-7" target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub profile (pyou-7)">
+                                <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/jialin-you/" target="_blank" rel="noopener noreferrer"
+                                aria-label="LinkedIn profile (jialin-you)">
+                                <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
                     </div>
-                    <div class="exp-company">ECZACHLY’S DATA ENGINEERING BOOTCAMP by Zach Wilson</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Intensive hands-on training in modern data engineering stack (AWS, Airflow, dbt, Snowflake).
-                    </p>
                 </div>
 
-                <!-- Education 2 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">M.S. Business Analytics</span>
-                        <span class="exp-date">Sep 2023 - Dec 2024</span>
-                    </div>
-                    <div class="exp-company">UCLA Anderson School of Management</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Focus on Data Science, Machine Learning, and Business Strategy.
-                    </p>
-                </div>
+                <canvas id="landscape" width="600" height="400" aria-hidden="true"></canvas>
+            </div>
+        </section>
 
-                <!-- Education 3 -->
-                <div class="exp-card">
-                    <div class="exp-header">
-                        <span class="exp-role">B.A. Business Economics</span>
-                        <span class="exp-date">Sep 2019 - Jun 2023</span>
-                    </div>
-                    <div class="exp-company">University of California, Irvine</div>
-                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">
-                        Specialization in Quantitative Economics and Data Analysis.
-                    </p>
+        <section id="skills" class="page-section" aria-labelledby="skills-title" tabindex="-1">
+            <div class="section-header">
+                <h2 class="section-title" id="skills-title">Skills</h2>
+                <p class="skill-hint" hidden>Select a tool to see how I use it.</p>
+            </div>
+            <div class="skill-grid">
+                <div>
+                    <h3>AI engineering</h3>
+                    <p>I cut ad hoc data requests by <strong>40%</strong> with an AI assistant that lets staff ask questions in plain English.</p>
+                    <ul>
+                        <li data-example="I build reusable Claude Code skills and coordinate subagents to review code and test changes in parallel before release."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #c95935"><path d="M2 12h20M12 2v20M5 5l14 14M5 19L19 5M3 8l18 8M8 3l8 18M3 16l18-8M8 21l8-18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Claude Code</li>
+                        <li data-example="I gave Codex decision logs and handoff notes so it could build on prior work without repeating technical research."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #2674cf"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13.5-1A5.6 5.6 0 0 1 18 19ZM8 10l3 3-3 3m5-1h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Codex</li>
+                        <li data-example="I turn business rules into testable Kiro specs so teams can catch gaps in reporting requirements before development starts."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #9051db"><path d="M4 20V10a8 8 0 0 1 16 0v10l-4-3-4 3-4-3ZM9 9v3m6-3v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Kiro</li>
+                        <li data-example="I cut ad hoc data requests by 40% with a LangChain assistant that translates staff questions into SQL." data-impact="40%"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #178270"><path d="M10 13a4 4 0 0 1 0-6l4-4a4.3 4.3 0 0 1 6 6l-3 3M14 11a4 4 0 0 1 0 6l-4 4a4.3 4.3 0 0 1-6-6l3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>LangChain</li>
+                        <li data-example="I used ChromaDB to retrieve context for a SQL assistant so staff could query data without knowing table names."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #de6540"><circle cx="8" cy="12" r="7" fill="#f2b42b"/><circle cx="16" cy="12" r="7" fill="#db6649"/><ellipse cx="12" cy="12" rx="3" ry="5.7" fill="#87447f"/></svg>ChromaDB</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Business intelligence</h3>
+                    <p>My Power BI dashboards flagged churn risk, helping teams respond to at-risk customers <strong>60% faster</strong>.</p>
+                    <ul>
+                        <li data-example="I cut sales analysis time by 26% with executive Power BI reports and automated SQL checks on capacity and revenue data." data-impact="26%"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #d69b10"><rect x="2" y="11" width="6" height="11" rx="1.3" fill="#d69612"/><rect x="9" y="6" width="6" height="16" rx="1.3" fill="#edb621"/><rect x="16" y="2" width="6" height="20" rx="1.3" fill="#ffce3a"/></svg>Power BI</li>
+                        <li data-example="I built DAX measures that flagged early signs of churn, helping teams respond to at-risk customers 60% faster." data-impact="60%"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #ad7912"><path d="M3 10h10m-9 11c6 0 2-18 9-18h1m-1 10 7 8m0-8-7 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>DAX</li>
+                        <li data-example="I turn recurring spreadsheet cleanup into reusable Power Query steps so analysts can refresh monthly reports in one pass."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #178364"><path d="M2 4h20l-8 9v6l-4 2v-8ZM6 8h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Power Query</li>
+                        <li data-example="I connect Tableau views so sales leaders can drill from a regional revenue drop to the products behind it."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #2872b3"><path d="M12 7v10M7 12h10M12 1v4m-2-2h4M12 19v4m-2-2h4M1 12h4m-2-2v4m16-2h4m-2-2v4M5 4v4M3 6h4m12-2v4m-2-2h4M5 16v4m-2-2h4m12-2v4m-2-2h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Tableau</li>
+                        <li data-example="I use row-level security in QuickSight to give every regional manager a tailored view of one shared sales dashboard."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #8e58c6"><path d="M3 19V5m0 14h18M6 14l5-6 4 3 6-8m-5 0h5v5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>QuickSight</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Data engineering</h3>
+                    <p>I cut reporting delays from <strong>24 hours to 1 hour</strong> by updating only the records that changed.</p>
+                    <ul>
+                        <li data-example="I cut reporting delays from 24 hours to 1 hour by replacing full table refreshes with incremental SQL Server loads." data-impact="24 hours to 1 hour"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #3378b1"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="6" rx="8" ry="3.5"/><path d="M4 6v12c0 5 16 5 16 0V6M4 12c0 5 16 5 16 0"/></g></svg>SQL</li>
+                        <li data-example="I built a Python pipeline that turns SEC filings into comparable quarterly financials for 314 companies." data-impact="314 companies"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #3879ab"><path fill="currentColor" d="M6 7V4Q6 1 12 1t6 3v5q0 2-3 2H9q-4 0-4 5H3Q1 16 1 12t3-4h8V7Z"/><path fill="#edb82b" transform="rotate(180 12 12)" d="M6 7V4Q6 1 12 1t6 3v5q0 2-3 2H9q-4 0-4 5H3Q1 16 1 12t3-4h8V7Z"/><circle cx="9" cy="4" r="1" fill="white"/><circle cx="15" cy="20" r="1" fill="white"/></svg>Python</li>
+                        <li data-example="I build dbt models with tests for duplicate orders and missing keys to catch revenue errors before they reach executives."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #ec6544"><path d="M3 3q7 1 9 6 2-5 9-6-1 7-6 9 5 2 6 9-7-1-9-6-2 5-9 6 1-7 6-9-5-2-6-9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>dbt</li>
+                        <li data-example="I orchestrate Airflow tasks with retries and quality checks so a failed data load can’t publish an incomplete dashboard."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #258c9b"><path d="M12 12L4 4Q8 0 15 2Z" transform="rotate(0 12 12)" fill="#129fae"/><path d="M12 12L4 4Q8 0 15 2Z" transform="rotate(90 12 12)" fill="#e25451"/><path d="M12 12L4 4Q8 0 15 2Z" transform="rotate(180 12 12)" fill="#387ddb"/><path d="M12 12L4 4Q8 0 15 2Z" transform="rotate(270 12 12)" fill="#20ac72"/></svg>Airflow</li>
+                        <li data-example="I used AWS Glue to validate new playoff records so analysts could compare 30 seasons without double counting games." data-impact="30 seasons"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #bc5196"><path d="M3 7l9-5 9 5-9 5ZM3 7v10l9 5 9-5V7M3 12l9 5 9-5M12 12v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>AWS Glue</li>
+                        <li data-example="I orchestrated Python scripts and SQL procedures in Azure Data Factory to keep Power BI reports current without manual refreshes."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #2583cb"><path d="M2 21V10l7 4v-4l7 4V3h5v18ZM6 17h1m4 0h1m4 0h1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Azure Data Factory</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Full-stack development</h3>
+                    <p>I built Tickerlens so investors can compare financials across <strong>314 companies</strong> and test five-year valuations.</p>
+                    <ul>
+                        <li data-example="I built FastAPI endpoints that let investors compare companies across 2,856 quarterly records without merging spreadsheets." data-impact="2,856 quarterly records"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #009486"><circle cx="12" cy="12" r="11" fill="currentColor"/><path fill="white" d="M14 3 6 13h5l-1 8 8-11h-5Z"/></svg>FastAPI</li>
+                        <li data-example="I used HTMX to load news separately so investors could start reviewing financials while headlines loaded."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #3c77bf"><path d="M7 7l-6 5 6 5m10-10 6 5-6 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>HTMX</li>
+                        <li data-example="I built interactive Plotly charts so investors can spot a shift in performance and inspect the quarter behind it."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #8661cd"><path d="M4 20v-5m5 5V9m5 11v-8m5 8V5M4 10v.2M9 4v.2m5 2.8v.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Plotly</li>
+                        <li data-example="I packaged Tickerlens and its dependencies in Docker to make releases repeatable across local development and Railway."><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #2485d4"><path fill="currentColor" d="M1 13h16q2 0 2-2-1-2 0-4 2 1 2 3l3 1q-1 3-4 3-2 7-11 7-7 0-8-8Z"/><rect x="2" y="9" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="6" y="9" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="10" y="9" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="14" y="9" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="6" y="5" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="10" y="5" width="3.2" height="3" rx=".3" fill="currentColor"/><rect x="10" y="1" width="3.2" height="3" rx=".3" fill="currentColor"/></svg>Docker</li>
+                        <li data-example="I configured GitHub Actions to run over 2,600 Python tests on each Tickerlens pull request to catch regressions before release." data-impact="over 2,600 Python tests"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" style="--ink: #2874bc"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="4"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="4"/><path d="M10 6h5M6 10v4q0 4 4 4h4m2 0 1.5 1.5 2.5-3"/></g></svg>GitHub Actions</li>
+                    </ul>
                 </div>
             </div>
-        </div>
-        </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" style="background: var(--bg-secondary);">
-        <div class="section-header">
-            <span class="section-tag">Skills</span>
-            <h2 class="section-title">Technical Arsenal</h2>
-            <p class="section-desc">My technical toolkit for building robust data solutions.</p>
-        </div>
-
-        <div class="skills-grid">
-            <!-- Skill Category 1 -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fas fa-code"></i>
-                </div>
-                <h3 class="skill-title">Languages</h3>
-                <ul class="skill-list">
-                    <li><i class="devicon-python-plain colored"></i> Python</li>
-                    <li><i class="devicon-mysql-original colored"></i> SQL</li>
-                    <li><i class="devicon-r-plain colored"></i> R</li>
-                    <li><i class="devicon-javascript-plain colored"></i> JavaScript</li>
-                </ul>
-            </div>
-
-            <!-- Skill Category 2 -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fas fa-database"></i>
-                </div>
-                <h3 class="skill-title">Data Engineering</h3>
-                <ul class="skill-list">
-                    <li><i class="devicon-amazonwebservices-plain-wordmark colored"></i> AWS
-                    </li>
-                    <li><i class="devicon-azure-plain colored"></i> Azure</li>
-                    <li><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
-                            style="width: 30px; height: 1.2rem; display: inline-block; vertical-align: middle; margin-right: 10px; fill: #29B5E8;">
-                            <path
-                                d="M11.654.174V2.377H9.682v.58h1.972V5.16h.696V2.957h1.97v-.58h-1.97V.174h-.348zm6.03 2.262l-.002 1.623v1.623h-2.957v.927h2.957v3.188H18.725l.011-1.582.02-1.576 1.465-.02 1.46-.01v-.927H18.728V2.436h-.522zm-12.407.06V5.686H2.291v.925H5.277V9.801h.985V6.61h3.013v-.925H6.262V2.496H5.77zm6.086 5.27v3.593H8.06v1.188h3.304v3.596h1.28v-3.596H15.953v-1.188H12.643V7.766h-.637zm9.721 1.55v2.221h-2.012v.811h2.012v2.261h.887v-2.261H24v-.811h-2.029V9.317h-.422zm-19.111.131V11.621H0v.621H1.973v2.194H2.64v-2.194h2v-.62H2.609V9.446h-.318zm15.709 4.516v3.254h-3.016v.927h3.016v3.217h1.072v-3.216H21.74v-.928H18.754v-3.254h-.533zm-12.463.008v3.246H2.262v.928h2.957v3.189H6.32v-3.189h2.955v-.928H6.32V13.97h-.55zm6.316 4.578l.002 1.103v1.1H9.566v.812h1.971v2.262h.928l.012-1.119.017-1.143H14.463v-.812h-2V18.549h-.465z" />
-                        </svg> Snowflake</li>
-                    <li><i class="devicon-apacheairflow-plain colored"></i> Airflow</li>
-                    <li><i class="devicon-docker-plain colored"></i> Docker</li>
-                </ul>
-            </div>
-
-            <!-- Skill Category 3 -->
-            <div class="skill-card">
-                <div class="skill-icon">
-                    <i class="fas fa-chart-bar"></i>
-                </div>
-                <h3 class="skill-title">Analytics & Viz</h3>
-                <ul class="skill-list">
-                    <li><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
-                            style="width: 30px; height: 1.2rem; display: inline-block; vertical-align: middle; margin-right: 10px; fill: #E97627;">
-                            <path
-                                d="M11.654.174V2.377H9.682v.58h1.972V5.16h.696V2.957h1.97v-.58h-1.97V.174h-.348zm6.03 2.262l-.002 1.623v1.623h-2.957v.927h2.957v3.188H18.725l.011-1.582.02-1.576 1.465-.02 1.46-.01v-.927H18.728V2.436h-.522zm-12.407.06V5.686H2.291v.925H5.277V9.801h.985V6.61h3.013v-.925H6.262V2.496H5.77zm6.086 5.27v3.593H8.06v1.188h3.304v3.596h1.28v-3.596H15.953v-1.188H12.643V7.766h-.637zm9.721 1.55v2.221h-2.012v.811h2.012v2.261h.887v-2.261H24v-.811h-2.029V9.317h-.422zm-19.111.131V11.621H0v.621H1.973v2.194H2.64v-2.194h2v-.62H2.609V9.446h-.318zm15.709 4.516v3.254h-3.016v.927h3.016v3.217h1.072v-3.216H21.74v-.928H18.754v-3.254h-.533zm-12.463.008v3.246H2.262v.928h2.957v3.189H6.32v-3.189h2.955v-.928H6.32V13.97h-.55zm6.316 4.578l.002 1.103v1.1H9.566v.812h1.971v2.262h.928l.012-1.119.017-1.143H14.463v-.812h-2V18.549h-.465z" />
-                        </svg> Tableau</li>
-                    <li><i class="fas fa-chart-pie" style="color: #F2C811;"></i> Power BI</li>
-                    <li><i class="fas fa-cloud" style="color: #4285F4;"></i> Looker</li>
-                    <li><i class="devicon-pandas-plain colored"></i> Pandas/NumPy</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="section-header">
-            <span class="section-tag">Portfolio</span>
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-desc">A selection of end-to-end data engineering, analytics, and AI projects.</p>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">GenAI & Engineering</span>
-                    <h3 class="project-title">ApplyPro AI</h3>
-                    <p class="project-desc">
-                        An LLM-powered job application assistant that automates resume tailoring and cover letter
-                        generation. Built with OpenAI API and LangChain.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">OpenAI API</span>
-                        <span class="tech-tag">LangChain</span>
-                        <span class="tech-tag">Streamlit</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/pyou-7/ApplyPro-AI-An-LLM-Powered-Job-Application-Assistant"
-                            class="project-link" target="_blank"><i class="fab fa-github"></i> View Code</a>
-                    </div>
+        <!-- Selected projects -->
+        <section id="projects" class="page-section" tabindex="-1">
+            <div class="section-header">
+                <h2 class="section-title">Selected projects</h2>
+                <div class="work-tabs" role="tablist" aria-label="Selected projects">
+                    <button type="button" role="tab" id="select-tickerlens" aria-controls="work-tickerlens" aria-selected="true">Tickerlens</button>
+                    <button type="button" role="tab" id="select-nba" aria-controls="work-nba" aria-selected="false" tabindex="-1">AWS Data Pipeline</button>
+                    <button type="button" role="tab" id="select-applypro" aria-controls="work-applypro" aria-selected="false" tabindex="-1">ApplyPro.ai</button>
                 </div>
             </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">Cloud Architecture</span>
-                    <h3 class="project-title">NBA Serverless Pipeline</h3>
-                    <p class="project-desc">
-                        End-to-end serverless data pipeline on AWS. Ingests NBA game data, processes it with
-                        Lambda/Glue, and stores it in S3/DynamoDB for analytics.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">AWS Lambda</span>
-                        <span class="tech-tag">Amazon S3</span>
-                        <span class="tech-tag">AWS Glue</span>
-                        <span class="tech-tag">DynamoDB</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/pyou-7/NBA-Playoffs-Serverless-Data-Pipeline" class="project-link"
-                            target="_blank"><i class="fab fa-github"></i> View Code</a>
+            <div class="showcase" role="tabpanel" tabindex="0" aria-labelledby="select-tickerlens" id="work-tickerlens">
+                <div class="work-copy">
+                    <h3>Tickerlens</h3>
+                    <p class="work-description"><span class="screen-copy">What would a stock be worth if growth slowed? I built Tickerlens so investors can compare cash flows from SEC filings and test their own five-year valuations in one place.</span><span class="print-copy">Built a research app to compare SEC filings across 314 companies and test five-year valuations.</span></p>
+                    <p class="stack-line">Built with Claude Code, Codex &amp; Gemini</p>
+                    <div class="work-links">
+                        <button type="button" class="btn-link" data-open-modal="tickerlens" aria-haspopup="dialog">Details</button>
+                        <a class="artifact-link" href="https://github.com/pyou-7/Tickerlens/blob/main/docs/ARCHITECTURE.md"
+                            target="_blank" rel="noopener noreferrer">Architecture <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/pyou-7/Tickerlens" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code
+                        </a>
                     </div>
                 </div>
+                <div class="experiment build-notes">
+                    <div class="readout"><strong>How I built it</strong></div>
+                    <a href="https://github.com/pyou-7/Tickerlens/blob/main/docs/AGENT_HANDOFF.md" target="_blank" rel="noopener noreferrer">
+                        <strong>AI workflow ↗</strong>
+                        <p>I used decision logs as shared memory and short handoffs to give each coding agent the context for its next task.</p>
+                    </a>
+                    <a href="https://github.com/pyou-7/Tickerlens/blob/main/src/tickerlens/services/financials.py" target="_blank" rel="noopener noreferrer">
+                        <strong>Backend ↗</strong>
+                        <p>I built a Python pipeline that turns SEC filings from 314 companies into comparable quarterly metrics served by FastAPI.</p>
+                    </a>
+                    <a href="https://github.com/pyou-7/Tickerlens/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">
+                        <strong>Frontend ↗</strong>
+                        <p>I built interactive charts with Plotly and a valuation grid that updates in the browser as investors change assumptions.</p>
+                    </a>
+                </div>
             </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">Data Warehousing</span>
-                    <h3 class="project-title">Tokyo Olympic Pipeline</h3>
-                    <p class="project-desc">
-                        Orchestrated data pipeline using Azure Data Factory to ingest Olympic datasets, transform them
-                        with Databricks, and load into Synapse Analytics.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Azure Data Factory</span>
-                        <span class="tech-tag">Databricks</span>
-                        <span class="tech-tag">Synapse Analytics</span>
-                        <span class="tech-tag">Spark</span>
+            <div class="showcase" role="tabpanel" tabindex="0" aria-labelledby="select-nba" id="work-nba" hidden>
+                <div class="work-copy">
+                    <h3>AWS Serverless Data Pipeline</h3>
+                    <p class="work-description"><span class="screen-copy">I automated daily updates for an NBA Playoffs dashboard. Analysts can compare 30 seasons of team and player stats while the pipeline processes only new games.</span><span class="print-copy">Automated daily NBA playoff updates and data quality checks for a dashboard covering 30 seasons.</span></p>
+                    <p class="stack-line">AWS Lambda · Glue · Athena · Grafana</p>
+                    <div class="work-links">
+                        <button type="button" class="btn-link" data-open-modal="nba" aria-haspopup="dialog">See pipeline</button>
+                        <a class="artifact-link" href="https://github.com/pyou-7/NBA-Playoffs-Serverless-Data-Pipeline/blob/main/Grafana_Visualizations/Overview_Page_1.png"
+                            target="_blank" rel="noopener noreferrer">Dashboard <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/pyou-7/NBA-Playoffs-Serverless-Data-Pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code
+                        </a>
                     </div>
-                    <div class="project-links">
+                </div>
+                <div class="experiment">
+                    <div class="readout"><output for="season">≈108 points per game</output><span>NBA Playoffs</span></div>
+                    <svg class="plot" viewBox="0 0 460 145" aria-hidden="true"></svg>
+                    <label for="season">Playoff season <span id="season-year">2025</span></label>
+                    <input type="range" id="season" min="1996" max="2025" value="2025" aria-describedby="nba-source">
+                    <p id="nba-source">Team scoring averages, 1996–2025 · Rounded from Grafana.</p>
+                </div>
+            </div>
+            <div class="showcase" role="tabpanel" tabindex="0" aria-labelledby="select-applypro" id="work-applypro" hidden>
+                <div class="work-copy">
+                    <h3>ApplyPro.ai</h3>
+                    <p class="work-description"><span class="screen-copy">One résumé produces three job matches, a cover letter and a recruiter email.</span><span class="print-copy">Developed a résumé matching tool that ranks jobs and drafts tailored cover letters and recruiter emails.</span></p>
+                    <p class="stack-line">Python · SentenceTransformers · Streamlit</p>
+                    <div class="work-links">
+                        <button type="button" class="btn-link" data-open-modal="applypro" aria-haspopup="dialog">Details</button>
+                        <a class="artifact-link" href="https://github.com/pyou-7/ApplyPro-AI-An-LLM-Powered-Job-Application-Assistant/blob/main/Architecture%20and%20Demo%20Images/Demo.png"
+                            target="_blank" rel="noopener noreferrer">App preview <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/pyou-7/ApplyPro-AI-An-LLM-Powered-Job-Application-Assistant" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code
+                        </a>
+                    </div>
+                </div>
+                <div class="experiment">
+                    <div class="readout"><strong>~70% less manual time</strong></div>
+                    <p>Project team estimate for preparing an application</p>
+                    <dl class="time-index">
+                        <dt>Manual workflow</dt><dd>100%</dd>
+                        <dt>With ApplyPro</dt><dd>~30%</dd>
+                    </dl>
+                    <a class="evidence" href="https://github.com/pyou-7/ApplyPro-AI-An-LLM-Powered-Job-Application-Assistant/blob/main/README.md#L60" target="_blank" rel="noopener noreferrer">Project estimate ↗</a>
+                </div>
+            </div>
+            <details>
+                <summary>More projects <span>(4)</span></summary>
+                <div class="projects-grid">
+                    <article class="project-card spotlight-card" data-project="zoomcamp">
+                    <h3 class="project-title">Data Engineering Zoomcamp</h3>
+                    <div class="project-actions">
+                        <button type="button" class="btn-link" data-open-modal="zoomcamp">
+                            View details →
+                        </button>
+                        <a href="https://github.com/pyou-7/Data_Engineer_Zoomcamp" class="project-link" target="_blank"
+                            rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code<span class="visually-hidden"> for Data
+                                Engineering Zoomcamp on GitHub</span>
+                        </a>
+                    </div>
+                </article>
+                    <article class="project-card spotlight-card" data-project="tokyo">
+                    <h3 class="project-title">Tokyo Olympic Azure Pipeline</h3>
+                    <div class="project-actions">
+                        <button type="button" class="btn-link" data-open-modal="tokyo">
+                            View details →
+                        </button>
                         <a href="https://github.com/pyou-7/tokyo-olympic-azure-data-engineering-project"
-                            class="project-link" target="_blank"><i class="fab fa-github"></i> View Code</a>
+                            class="project-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code<span class="visually-hidden"> for
+                                Tokyo Olympic Azure Pipeline on GitHub</span>
+                        </a>
                     </div>
+                </article>
+                    <article class="project-card spotlight-card" data-project="sql-suite">
+                    <h3 class="project-title">SQL Data Cleaning &amp; Analysis</h3>
+                    <div class="project-actions">
+                        <a href="https://github.com/pyou-7/SQL-Data-Analysis-Projects" class="btn-link" target="_blank"
+                            rel="noopener noreferrer">
+                            Analysis repo ↗<span class="visually-hidden"> (SQL Data Analysis Projects)</span>
+                        </a>
+                        <a href="https://github.com/pyou-7/SQL-Data-Cleaning-Projects" class="project-link"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Cleaning<span class="visually-hidden"> (SQL
+                                Data Cleaning Projects)</span>
+                        </a>
+                    </div>
+                </article>
+                    <article class="project-card spotlight-card" data-project="covid-stocks">
+                    <h3 class="project-title">COVID-19 Impact Across U.S. Industries</h3>
+                    <div class="project-actions">
+                        <span class="project-meta-note">Python notebook</span>
+                        <a href="https://github.com/pyou-7/Impact-of-Covid-19-on-Different-Industries-in-the-U.S."
+                            class="project-link" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg> Code<span class="visually-hidden"> for
+                                COVID-19 Industry Impact on GitHub</span>
+                        </a>
+                    </div>
+                </article>
                 </div>
-            </div>
+            </details>
+        </section>
 
-            <!-- Project 4 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">Machine Learning</span>
-                    <h3 class="project-title">Credit Default Prediction</h3>
-                    <p class="project-desc">
-                        Predictive model to assess credit risk using historical financial data. Implemented XGBoost and
-                        Random Forest classifiers with 92% accuracy.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Scikit-Learn</span>
-                        <span class="tech-tag">XGBoost</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/pyou-7/Credit_Card_Default_Prediction" class="project-link"
-                            target="_blank"><i class="fab fa-github"></i> View Code</a>
-                    </div>
+        <section id="experience" class="page-section" tabindex="-1">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+            </div>
+            <article class="timeline-item job">
+                <a class="company-link" href="https://westcoastuniversity.edu/" target="_blank" rel="noopener noreferrer" aria-label="West Coast University website"><img class="company-logo" src="images/experience/west-coast-university.png" width="44" height="44" alt=""></a>
+                <div class="timeline-head">
+                    <h3 class="timeline-role">West Coast University</h3>
+                    <span class="timeline-date">Jul 2025 – Jul 2026</span>
                 </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">Data Analysis</span>
-                    <h3 class="project-title">COVID-19 Analysis</h3>
-                    <p class="project-desc">
-                        Comprehensive analysis of global COVID-19 trends. Created interactive visualizations to track
-                        infection rates and vaccination progress.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">R</span>
-                        <span class="tech-tag">Tidyverse</span>
-                        <span class="tech-tag">Ggplot2</span>
-                        <span class="tech-tag">Tableau</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/pyou-7/Covid-19-Data-Analysis" class="project-link"
-                            target="_blank"><i class="fab fa-github"></i> View Code</a>
-                    </div>
+                <p class="timeline-org">Business Intelligence Analyst</p>
+                <p class="timeline-desc">
+                    <span class="screen-copy">I built a Claude-powered tool that let staff query data in plain English, cutting ad hoc requests by <strong>40%</strong>. Switching to incremental SQL Server updates cut reporting delays from <strong>24 hours to 1 hour</strong>.</span>
+                    <span class="print-copy">Built a text-to-SQL tool with Claude, LangChain and ChromaDB for marketing, operations and academic teams, reducing ad hoc data requests by 40%. Automated Power BI refreshes with Python, SQL Server and Azure Data Factory, cutting data latency from 24 hours to 1 hour. Introduced Git and Azure DevOps CI/CD to a 10-person team and reduced onboarding from weeks to days.</span>
+                </p>
+            </article>
+            <article class="timeline-item job">
+                <a class="company-link" href="https://www.groundworks.com/" target="_blank" rel="noopener noreferrer" aria-label="Groundworks website"><img class="company-logo" src="images/experience/groundworks.png" width="44" height="44" alt=""></a>
+                <div class="timeline-head">
+                    <h3 class="timeline-role">Groundworks</h3>
+                    <span class="timeline-date">Jan 2025 – Apr 2025</span>
                 </div>
-            </div>
+                <p class="timeline-org">Business Intelligence Analyst</p>
+                <p class="timeline-desc">
+                    <span class="screen-copy">I cut sales analysis time by <strong>26%</strong> with automated SQL checks and executive Power BI reports. Regional dashboards helped sales leaders track product performance and improved operational efficiency by <strong>17%</strong>.</span>
+                    <span class="print-copy">Cut sales analysis time by 26% with automated SQL Server checks and executive Power BI reports on capacity and revenue. Built regional sales dashboards that improved operational efficiency by 17%.</span>
+                </p>
+            </article>
+            <details>
+                <summary>Earlier roles &amp; education</summary>
+                <h3 class="group-heading">Earlier roles</h3>
+                <article class="timeline-item job">
+                    <a class="company-link" href="https://lacapm.com/" target="_blank" rel="noopener noreferrer" aria-label="Los Angeles Capital Management website"><img class="company-logo" src="images/experience/la-capital.svg" width="44" height="44" alt=""></a>
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">Los Angeles Capital Management</h3>
+                        <span class="timeline-date">Sep 2024 – Dec 2024</span>
+                    </div>
+                    <p class="timeline-org">Equity Research Analyst · UCLA capstone</p>
+                </article>
+                <article class="timeline-item job">
+                    <a class="company-link" href="https://data-sleek.com/" target="_blank" rel="noopener noreferrer" aria-label="Data-Sleek website"><img class="company-logo" src="images/experience/data-sleek.png" width="44" height="44" alt=""></a>
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">Data-Sleek</h3>
+                        <span class="timeline-date">Jun 2024 – Dec 2024</span>
+                    </div>
+                    <p class="timeline-org">Data Engineering Intern</p>
+                </article>
+                <article class="timeline-item job">
+                    <a class="company-link" href="https://globalmusicrights.com/" target="_blank" rel="noopener noreferrer" aria-label="Global Music Rights website"><img class="company-logo" src="images/experience/global-music-rights.png" width="44" height="44" alt=""></a>
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">Global Music Rights</h3>
+                        <span class="timeline-date">May 2024 – Aug 2024</span>
+                    </div>
+                    <p class="timeline-org">Business Intelligence Engineering Intern</p>
+                </article>
+                <article class="timeline-item job">
+                    <a class="company-link" href="https://www.monsterenergy.com/" target="_blank" rel="noopener noreferrer" aria-label="Monster Energy website"><img class="company-logo" src="images/experience/monster-energy.ico" width="44" height="44" alt=""></a>
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">Monster Energy</h3>
+                        <span class="timeline-date">May 2023 – Aug 2023</span>
+                    </div>
+                    <p class="timeline-org">Data Analyst Intern</p>
+                </article>
+                <h3 class="group-heading">Education</h3>
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">M.S. Business Analytics</h3>
+                        <span class="timeline-date">Sep 2023 – Dec 2024</span>
+                    </div>
+                    <div class="timeline-org">UCLA Anderson School of Management</div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">B.S. in Business Information Management</h3>
+                        <span class="timeline-date">Sep 2019 – Jun 2023</span>
+                    </div>
+                    <div class="timeline-org">University of California, Irvine</div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3 class="timeline-role">Infrastructure Excellence Certificate</h3>
+                        <span class="timeline-date">Nov 2024 – Feb 2025</span>
+                    </div>
+                    <div class="timeline-org">ECZACHLY’s Data Engineering Bootcamp</div>
+                </article>
+            </details>
+        </section>
 
-            <!-- Project 6 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-overline">Visualization</span>
-                    <h3 class="project-title">Rental Dashboard</h3>
-                    <p class="project-desc">
-                        Interactive dashboard for analyzing rental market trends. Provides insights on pricing,
-                        location, and amenities to guide investment decisions.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Tableau</span>
-                        <span class="tech-tag">SQL</span>
-                        <span class="tech-tag">Excel</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/pyou-7/Rental-Dashboard" class="project-link" target="_blank"><i
-                                class="fab fa-github"></i> View Code</a>
-                    </div>
+        <section id="certifications" class="page-section" tabindex="-1">
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+            </div>
+            <article class="credential">
+                <h3><a href="https://learn.microsoft.com/api/credentials/share/en-us/dataguy35-8801/2F86D2E20792BE15?sharingId=7C1AC9F8BFCD3E18" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/microsoft.svg" alt="" width="44" height="44">DP-600: Microsoft Fabric Analytics Engineer Associate <span aria-hidden="true">↗</span></a></h3>
+                <p>Microsoft · Issued Sep 2026 · Expires Sep 2027</p>
+            </article>
+            <article class="credential">
+                <h3><a href="https://www.credly.com/badges/13870424-44f3-4203-8b28-a2d35182ece8/linked_in_profile" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/aws.svg" alt="" width="44" height="44">AWS Certified Solutions Architect – Associate <span aria-hidden="true">↗</span></a></h3>
+                <p>Amazon Web Services (AWS) · Issued Jul 2025 · Expires Jul 2028</p>
+            </article>
+            <article class="credential">
+                <h3><a href="https://www.credly.com/badges/696819f5-aade-4eb1-a112-638eef350c9d/public_url" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/astronomer.svg" alt="" width="44" height="44">Apache Airflow 3 Fundamentals <span aria-hidden="true">↗</span></a></h3>
+                <p>Astronomer · Issued Jan 2026</p>
+            </article>
+            <details>
+                <summary>More certifications &amp; courses <span>(7)</span></summary>
+                <article class="credential">
+                    <h3><a href="https://learn.dataexpert.io/certification/pyou-7/yt-bootcamp-completion" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/dataexpert.png" alt="" width="44" height="44">YouTube - Data Engineering Completion Certificate <span aria-hidden="true">↗</span></a></h3>
+                    <p>DataExpert.io · Issued Aug 2025</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/1ebfc27c5fc9d11af95e68799aa8c60e312e67a0" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/datacamp.ico" alt="" width="44" height="44">Data Analyst in Power BI <span aria-hidden="true">↗</span></a></h3>
+                    <p>DataCamp · Issued Jul 2025</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.datacamp.com/certificate/SQA0012545723594" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/datacamp.ico" alt="" width="44" height="44">SQL Associate <span aria-hidden="true">↗</span></a></h3>
+                    <p>DataCamp · Issued Apr 2025 · Expires Apr 2027</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.dataexpert.io/certification/pyou-7/free-bootcamp-completion" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/dataexpert.png" alt="" width="44" height="44">DataExpert.io Free Data Engineering Bootcamp <span aria-hidden="true">↗</span></a></h3>
+                    <p>DataExpert.io · Issued Feb 2025</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.hackerrank.com/certificates/iframe/08ae8f98d4d7" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/hackerrank.svg" alt="" width="44" height="44">SQL (Advanced) <span aria-hidden="true">↗</span></a></h3>
+                    <p>HackerRank · Issued Sep 2024</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/4699c95308d6550eaed3f249cccae786ff670a2c" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/datacamp.ico" alt="" width="44" height="44">Data Engineer in Python <span aria-hidden="true">↗</span></a></h3>
+                    <p>DataCamp · Issued Sep 2024</p>
+                </article>
+                <article class="credential">
+                    <h3><a href="https://www.linkedin.com/learning/certificates/b2ffe80b2b928ffe10871b7ef704d6deb6a64486be9ee00cdb6accc5fda2cbeb/" target="_blank" rel="noopener noreferrer"><img class="issuer" src="images/issuers/microsoft.svg" alt="" width="44" height="44">Career Essentials in Generative AI by Microsoft and LinkedIn <span aria-hidden="true">↗</span></a></h3>
+                    <p>Microsoft · Issued Apr 2024</p>
+                </article>
+            </details>
+        </section>
+
+        <section id="contact" class="page-section" tabindex="-1">
+            <div class="contact-card">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-actions">
+                    <a href="mailto:patyou1209@gmail.com" class="email-link">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-envelope"/></svg>
+                        <span>patyou1209@gmail.com</span>
+                    </a>
+                    <button type="button" class="btn btn-secondary" id="copy-email" data-email="patyou1209@gmail.com">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span id="copy-email-label">Copy email</span>
+                    </button>
                 </div>
+                <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
             </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <h2 class="section-title">What's Next?</h2>
-        <h1 class="contact-title">Get In Touch</h1>
-        <p class="contact-text">
-            I'm currently looking for new opportunities. Whether you have a question or just want to say hi,
-            I'll try my best to get back to you!
-        </p>
-        <a href="mailto:patyou1209@gmail.com" class="cta-button">Say Hello</a>
-        <div class="social-links">
-            <a href="https://github.com/pyou-7" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/jialinyou" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:patyou1209@gmail.com"><i class="fas fa-envelope"></i></a>
-        </div>
-    </section>
+            <a class="back-top" href="#hero" aria-label="Back to top">↑</a>
+        </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <span class="footer-logo">Jialin You.</span>
-                <p class="footer-role">Data Engineer & Analytics Specialist</p>
+    <!-- Native Case-Study Dialog -->
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+        <div class="dialog-header">
+            <div>
+                <span class="project-badge" id="dialog-badge">Architecture</span>
+                <h2 id="dialog-title" class="dialog-title">Project Title</h2>
             </div>
-            <div class="footer-right">
-                <div class="social-links-footer">
-                    <a href="https://github.com/pyou-7" target="_blank" aria-label="GitHub"><i
-                            class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/jialinyou" target="_blank" aria-label="LinkedIn"><i
-                            class="fab fa-linkedin"></i></a>
-                    <a href="mailto:patrick.you@outlook.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <button type="button" class="dialog-close" id="dialog-close" aria-label="Close project details">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+        </div>
+        <p class="dialog-summary" id="dialog-summary"></p>
+
+        <div class="dialog-flow" id="dialog-flow" role="group" aria-label="Architecture pipeline flow"></div>
+
+        <div class="hero-console" hidden id="nba-demo" role="group" aria-label="Interactive pipeline architecture preview">
+            <div class="console-header">
+                <div class="console-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                </div>
+                <span class="console-title">AWS pipeline</span>
+                <span class="console-tag">interactive</span>
+            </div>
+
+            <div class="pipeline-switcher" role="tablist" aria-label="Pipeline stages">
+                <button type="button" class="stage-tab is-active" role="tab" aria-selected="true"
+                    aria-controls="stage-panel" data-stage="ingest" id="tab-ingest">
+                    Ingest
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false" tabindex="-1"
+                    aria-controls="stage-panel" data-stage="transform" id="tab-transform">
+                    Transform
+                </button>
+                <button type="button" class="stage-tab" role="tab" aria-selected="false" tabindex="-1"
+                    aria-controls="stage-panel" data-stage="serve" id="tab-serve">
+                    Serve
+                </button>
+            </div>
+
+            <!-- Mini DAG Flow Visualization -->
+            <div class="dag-track" aria-hidden="true">
+                <div class="dag-node is-active" data-node="ingest">
+                    <span class="dag-node-label">NBA API</span>
+                    <span class="dag-node-sub">Lambda</span>
+                </div>
+                <div class="dag-edge"></div>
+                <div class="dag-node" data-node="transform">
+                    <span class="dag-node-label">Parquet</span>
+                    <span class="dag-node-sub">Glue</span>
+                </div>
+                <div class="dag-edge"></div>
+                <div class="dag-node" data-node="serve">
+                    <span class="dag-node-label">SQL</span>
+                    <span class="dag-node-sub">Athena</span>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Jialin You. All rights reserved.</p>
-        </div>
-    </footer>
 
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="js/main.js"></script>
+            <div class="console-body" id="stage-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-ingest">
+                <p class="console-desc" id="stage-desc">
+                    Lambda loads playoff stats back to 1995. EventBridge schedules daily updates, and Firehose writes the raw records to S3.
+                </p>
+                <pre class="console-code"><code id="stage-code">Source    Balldontlie API
+Schedule  Daily + backfill
+Delivery  Kinesis Firehose
+Output    JSON in S3</code></pre>
+            </div>
+
+        </div>
+
+        <h3 class="dialog-subhead">Highlights</h3>
+        <ul class="dialog-points" id="dialog-points"></ul>
+
+        <h3 class="dialog-subhead">Stack</h3>
+        <div class="project-tech" id="dialog-stack"></div>
+
+        <div class="dialog-footer">
+            <a href="#" id="dialog-repo" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>
+                <span>View on GitHub</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="dialog-dismiss">Close</button>
+        </div>
+    </dialog>
 </body>
 
 </html>
